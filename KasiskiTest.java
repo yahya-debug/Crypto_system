@@ -10,7 +10,7 @@ public class KasiskiTest {
     /* Gemini API — same setup as ShiftCipherBreaker */
     private static final String API_URL = "https://generativelanguage.googleapis.com/v1beta/models/";
     private static final String MODEL   = "gemini-2.5-flash";
-    private static final String API_KEY = "AIzaSyAOOEktn4G7ffO-mh3DSkMJGl7Z4IFH-xs";
+    private static final String API_KEY = DotEnv.getOrThrow("KASISKI_API_KEY");
 
     public static ArrayList<int[]> estimateKeyLengths(String ciphertext) {
         // Clean

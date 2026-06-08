@@ -9,7 +9,7 @@ public class ShiftCipherBreaker {
 
    private static final String API_URL = "https://generativelanguage.googleapis.com/v1beta/models/";
    private static final String MODEL   = "gemini-2.5-flash";
-    private static final String API_KEY = "AIzaSyCFf3y8_bmCOhVBn4Nyd-sQoGcigvclG7k";
+    private static final String API_KEY = DotEnv.getOrThrow("SHIFT_BREAKER_API_KEY");
 
 
    public static Result breakCipher(String ciphertext) throws Exception {
